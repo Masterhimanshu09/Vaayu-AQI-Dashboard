@@ -11,3 +11,13 @@ services:
         value: 3.11.0
       - key: GEMINI_API_KEY
         sync: false
+
+  - type: web
+    name: vaayu-frontend
+    env: node
+    rootDir: vaayu-frontend
+    buildCommand: "npm install && npm run build"
+    startCommand: "npm run start"
+    envVars:
+      - key: NEXT_PUBLIC_BACKEND_URL
+        value: "https://vaayu-backend.onrender.com"
