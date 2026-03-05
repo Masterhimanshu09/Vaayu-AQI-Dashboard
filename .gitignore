@@ -1,0 +1,14 @@
+# Python
+backend/venv/
+backend/__pycache__/
+backend/*.pkl
+backend/.env
+
+# MacOS
+.DS_Store
+
+# Next.js
+vaayu-frontend/.next/
+vaayu-frontend/node_modules/
+vaayu-frontend/out/
+vaayu-frontend/.vercel/

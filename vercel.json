@@ -1,0 +1,8 @@
+{
+    "version": 2,
+    "framework": "nextjs",
+    "buildCommand": "cd vaayu-frontend && npm run build",
+    "devCommand": "cd vaayu-frontend && npm run dev",
+    "installCommand": "cd vaayu-frontend && npm install",
+    "outputDirectory": "vaayu-frontend/.next"
+}
